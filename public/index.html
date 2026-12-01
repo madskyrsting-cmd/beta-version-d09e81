@@ -22,8 +22,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@600;650;700;750&family=Newsreader:ital,wght@0,400;0,450;0,500;1,400;1,450&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./site.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20261201-membership2">
+  <script src="./site.js?v=20261201-membership2" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="icon-definitions" aria-hidden="true"><defs>
@@ -108,10 +108,27 @@
       <div class="wrap">
         <div class="section-label"><span class="eyebrow">Kragnæs Havn Bådelaug</span><span class="section-number">04 /</span></div>
         <div class="association-grid"><div class="association-copy"><div class="anchor-badge" aria-hidden="true"><svg class="icon"><use href="#icon-anchor"/></svg></div><h2 id="association-title">Et sted at<br>høre til.</h2><p id="association-intro">Vi ønsker en levende landsby, hvor initiativer, frivillighed og godt naboskab får plads til at vokse.</p><p id="association-body">Kragnæs Havn Bådelaug er et fælles mødested for Kragnæs og omegn. Medlemskab er åbent for alle, der gerne vil bakke op om fællesskabet.</p></div>
-          <div class="membership" id="medlemskab"><span class="eyebrow">Vær med i fællesskabet</span><h3>En lille indsats.<br>En stor forskel.</h3><div class="membership-price"><span>Årligt medlemskab</span><strong>100 <small>kr.</small></strong></div><div class="membership-price"><span>Årligt medlemskab med båd</span><strong>300 <small>kr.</small></strong></div><p class="membership-note">Medlemskab bekræftes ved indbetaling af kontingent. Skriv til os for information om betaling.</p><a class="button button-sand" href="mailto:madskyrsting@mac.com?subject=Medlemskab%20Kragn%C3%A6s%20Havn%20B%C3%A5delaug">Bliv medlem <svg class="icon" aria-hidden="true"><use href="#icon-north-east"/></svg></a><span class="membership-welcome">Alle er velkomne. Også uden båd.</span></div>
+          <div class="membership" id="medlemskab"><span class="eyebrow">Vær med i fællesskabet</span><h3>En lille indsats.<br>En stor forskel.</h3><div class="membership-price"><span>Årligt medlemskab</span><strong>100 <small>kr.</small></strong></div><div class="membership-price"><span>Årligt medlemskab med båd</span><strong>300 <small>kr.</small></strong></div><p class="membership-note">Tilmeld dig nemt herunder. Send tilmeldingsmailen og indbetal derefter kontingentet.</p>
+<form id="signup-form" class="signup-form">
+ <div class="signup-field"><label for="signup-name">Navn *</label><input id="signup-name" name="name" type="text" autocomplete="name" required placeholder="Dit fulde navn"></div>
+ <div class="signup-field"><label for="signup-address">Adresse *</label><input id="signup-address" name="address" type="text" autocomplete="street-address" required placeholder="Vej, nr., postnr. og by"></div>
+ <div class="signup-field"><label for="signup-email">E-mail *</label><input id="signup-email" name="email" type="email" autocomplete="email" required placeholder="din@email.dk"></div>
+ <div class="signup-field"><label for="signup-phone">Telefon *</label><input id="signup-phone" name="phone" type="tel" autocomplete="tel" required placeholder="Dit telefonnummer"></div>
+ <fieldset class="signup-types"><legend>Vælg medlemskab</legend>
+  <label class="signup-option"><input type="radio" name="membership" value="almindelig" checked><span>Almindeligt medlemskab <strong>100 kr./år</strong></span></label>
+  <label class="signup-option"><input type="radio" name="membership" value="baad"><span>Medlemskab med båd <strong>300 kr./år</strong></span></label>
+ </fieldset>
+ <p class="signup-small">Oplysningerne åbnes som en e-mail i dit eget mailprogram. De gemmes ikke på hjemmesiden. Du skal selv sende mailen.</p>
+ <button class="button button-sand signup-submit" type="submit">Send tilmelding <svg class="icon" aria-hidden="true"><use href="#icon-north-east"/></svg></button>
+ <p id="signup-status" class="signup-status" role="status" aria-live="polite"></p>
+</form>
+<div class="signup-payment"><span class="eyebrow">Betal kontingent</span><p><strong>Rise Sparekasse</strong></p><p>Reg.nr. <strong>0847</strong> · Kontonr. <strong>0000590606</strong></p><p>Oplys dit navn ved overførslen. Medlemskabet er bekræftet, når kontingentet er modtaget.</p></div><span class="membership-welcome">Alle er velkomne. Også uden båd.</span></div>
         </div>
       </div>
     </section>
+<section class="app-install-section wrap" id="hjemmeskaerm" aria-labelledby="install-title">
+ <div class="app-install-panel"><div><span class="eyebrow">KRAGNÆS I LOMMEN</span><h2 id="install-title">Altid lige ved hånden.</h2><p>Få Kragnæs Landsby på telefonens hjemmeskærm med hurtig adgang til nyheder og arrangementer – uden appbutik.</p></div><div class="app-install-steps"><p><strong>iPhone:</strong> Åbn siden i Safari, tryk på Del, og vælg Føj til hjemmeskærm.</p><p><strong>Android:</strong> Åbn i Chrome, tryk på menuen ⋮, og vælg Installer app eller Føj til startskærm.</p><button class="button button-green" id="install-app" type="button" hidden>Installer Kragnæs Landsby</button></div></div>
+</section>
   </main>
 
   <footer class="site-footer" id="kontakt">
