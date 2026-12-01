@@ -312,3 +312,29 @@ em { font-weight: 400; }
 .event-card p { font-size: 13px; line-height: 1.75; color: var(--muted); white-space: pre-line; margin-top: 9px; }
 .event-card .event-location { font-weight: 600; color: var(--green); }
 .event-photo { display: block; max-height: 210px; width: 100%; object-fit: cover; border-radius: 3px; margin-bottom: 18px; }
+
+/* Indmeldelse */
+.signup-form{display:grid;gap:14px;margin:24px 0}
+.signup-field{display:flex;flex-direction:column;gap:6px}
+.signup-field label,.signup-types legend{font:600 12px var(--sans);color:var(--ink)}
+.signup-field input{width:100%;min-height:45px;padding:10px 12px;border:1px solid rgba(36,76,67,.25);border-radius:3px;background:#fffefa;color:var(--ink);font:400 14px var(--sans)}
+.signup-field input:focus-visible{outline:2px solid #244c43;outline-offset:1px}
+.signup-types{border:0;padding:0;margin:0;display:grid;gap:9px}
+.signup-types legend{padding:0 0 9px}
+.signup-option{display:flex;gap:10px;align-items:flex-start;font-size:12px;line-height:1.55;cursor:pointer}
+.signup-option input{accent-color:var(--green);margin:3px 0 0}
+.signup-option span{display:flex;flex:1;justify-content:space-between;gap:10px}
+.signup-option strong{white-space:nowrap}
+.signup-small,.signup-status{font-size:11px;line-height:1.65;color:var(--muted)}
+.signup-status{color:var(--green);font-weight:600}
+.signup-submit{width:100%;justify-content:center;min-height:48px;cursor:pointer}
+.signup-payment{padding-top:18px;border-top:1px solid rgba(36,76,67,.24)}
+.signup-payment p{margin-top:8px;font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.signup-payment p:last-child{font-size:11px;color:var(--muted)}
+.app-install-section{padding:24px 0 80px}
+.app-install-panel{display:grid;grid-template-columns:1fr 1fr;gap:38px;background:var(--sage);border:1px solid var(--line);border-radius:4px;padding:36px 40px}
+.app-install-panel h2{font-size:clamp(34px,4vw,48px);margin:12px 0 16px}
+.app-install-panel p{font-size:13px;line-height:1.75;color:var(--muted)}
+.app-install-steps{display:grid;align-content:center;gap:10px}
+.app-install-steps strong{color:var(--green)}
+@media(max-width:700px){.app-install-panel{grid-template-columns:1fr;gap:20px;padding:26px}.app-install-section{padding:0 0 60px}}
