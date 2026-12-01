@@ -22,8 +22,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@600;650;700;750&family=Newsreader:ital,wght@0,400;0,450;0,500;1,400;1,450&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=20261201-membership3">
-  <script src="./site.js?v=20261201-membership3" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=20261201-membership4">
+  <script src="./site.js?v=20261201-membership4" defer></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="icon-definitions" aria-hidden="true"><defs>
@@ -115,10 +115,9 @@
  <div class="signup-field"><label for="signup-email">E-mail *</label><input id="signup-email" name="email" type="email" autocomplete="email" required placeholder="din@email.dk"></div>
  <div class="signup-field"><label for="signup-phone">Telefon *</label><input id="signup-phone" name="phone" type="tel" autocomplete="tel" required placeholder="Dit telefonnummer"></div>
  <fieldset class="signup-types"><legend>Vælg medlemskab</legend>
-  <label class="signup-option"><input type="radio" name="membership" value="almindelig" checked><span class="signup-radio-mark" aria-hidden="true"></span><span class="signup-option-copy"><strong>Almindeligt medlemskab</strong><small>For dig, der vil støtte fællesskabet</small></span><span class="signup-option-price">100 kr.<small>pr. år</small></span><span class="signup-check" aria-hidden="true">✓</span></label>
-  <label class="signup-option"><input type="radio" name="membership" value="baad"><span class="signup-radio-mark" aria-hidden="true"></span><span class="signup-option-copy"><strong>Medlemskab med båd</strong><small>Medlemskab inklusive båd</small></span><span class="signup-option-price">300 kr.<small>pr. år</small></span><span class="signup-check" aria-hidden="true">✓</span></label>
+  <label class="signup-option"><input type="radio" name="membership" value="almindelig" checked><span class="signup-radio-mark" aria-hidden="true"></span><span class="signup-original-text">Almindeligt medlemskab <strong>100 kr./år</strong></span></label>
+  <label class="signup-option"><input type="radio" name="membership" value="baad"><span class="signup-radio-mark" aria-hidden="true"></span><span class="signup-original-text">Medlemskab med båd <strong>300 kr./år</strong></span></label>
  </fieldset>
- <p class="signup-selection" id="signup-selection" aria-live="polite">✓ Du har valgt: <strong>Almindeligt medlemskab · 100 kr. om året</strong></p>
  <p class="signup-small">Oplysningerne åbnes som en e-mail i dit eget mailprogram. De gemmes ikke på hjemmesiden. Du skal selv sende mailen.</p>
  <button class="button button-sand signup-submit" type="submit">Send tilmelding <svg class="icon" aria-hidden="true"><use href="#icon-north-east"/></svg></button>
  <p id="signup-status" class="signup-status" role="status" aria-live="polite"></p>
