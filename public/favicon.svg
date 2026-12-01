@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="kragnæs – sol og to bølger">
 <rect width="64" height="64" fill="#244c43"/>
-<g fill="none" stroke="#e6d8ba" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
-<path d="M21 29a11 11 0 0 1 22 0"/>
-<path d="M32 10v5M14.5 17l4 4M49.5 17l-4 4"/>
-<path d="M10 39c5-7 10 7 15 0s10 7 15 0 10 7 14 0"/>
-<path d="M10 49c5-7 10 7 15 0s10 7 15 0 10 7 14 0"/>
+<g transform="translate(8 8)" fill="none" stroke="#e6d8ba" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M4 27c5-6 9 6 14 0s9 6 14 0 9 6 12 0M4 36c5-6 9 6 14 0s9 6 14 0 9 6 12 0"/>
+<path d="M14 19a10 10 0 0 1 20 0M24 2v4M7 9l3 3M41 9l-3 3"/>
 </g></svg>
