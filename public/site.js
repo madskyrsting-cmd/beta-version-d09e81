@@ -201,3 +201,32 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
  });
 }
+
+
+// Indmeldelse åbner en forudfyldt e-mail. Der gemmes ikke persondata på hjemmesiden.
+const signupForm=document.getElementById('signup-form');
+if(signupForm){
+ signupForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  if(!signupForm.reportValidity())return;
+  const get=id=>document.getElementById(id).value.trim();
+  const membership=signupForm.querySelector('input[name="membership"]:checked')?.value==='baad'?'Med båd – 300 kr./år':'Almindeligt – 100 kr./år';
+  const lines=[
+   'Hej Kragnæs Havn Bådelaug,','','Jeg ønsker at melde mig ind.','',
+   'Navn: '+get('signup-name'),
+   'Adresse: '+get('signup-address'),
+   'E-mail: '+get('signup-email'),
+   'Telefon: '+get('signup-phone'),
+   'Medlemskab: '+membership,'',
+   'Jeg indbetaler kontingent til Rise Sparekasse, reg.nr. 0847, kontonr. 0000590606.','','Venlig hilsen',get('signup-name')
+  ];
+  const url='mailto:madskyrsting@mac.com?subject='+encodeURIComponent('Indmeldelse – Kragnæs Havn Bådelaug – '+get('signup-name'))+'&body='+encodeURIComponent(lines.join('\\n'));
+  document.getElementById('signup-status').textContent='Din e-mail er klar. Send den fra dit mailprogram, og betal derefter kontingentet.';
+  window.location.href=url;
+ });
+}
+let deferredInstallPrompt=null;
+const installButton=document.getElementById('install-app');
+window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();deferredInstallPrompt=event;if(installButton)installButton.hidden=false;});
+if(installButton)installButton.addEventListener('click',async()=>{if(!deferredInstallPrompt)return;deferredInstallPrompt.prompt();await deferredInstallPrompt.userChoice;deferredInstallPrompt=null;installButton.hidden=true;});
+window.addEventListener('appinstalled',()=>{if(installButton)installButton.hidden=true;});
