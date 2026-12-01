@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="kragnæs – rund sol over to rolige bølger">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="kragnæs – fyldt sol over to rolige bølger">
 <rect width="64" height="64" fill="#244c43"/>
+<circle cx="32" cy="21" r="8.5" fill="#e6d8ba"/>
 <g fill="none" stroke="#e6d8ba" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="32" cy="21" r="8.5"/>
 <path d="M12 39 C20 36 24 42 32 39 S44 36 52 39"/>
 <path d="M12 48 C20 45 24 51 32 48 S44 45 52 48"/>
 </g></svg>
