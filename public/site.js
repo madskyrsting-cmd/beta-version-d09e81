@@ -193,3 +193,11 @@ Promise.allSettled([
 ]).then(results => {
   results.filter(result => result.status === 'rejected').forEach(result => console.warn(result.reason));
 });
+
+
+// Installerbar webapp; siden fungerer fortsat som almindelig hjemmeside.
+if ('serviceWorker' in navigator) {
+ window.addEventListener('load', () => {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+ });
+}

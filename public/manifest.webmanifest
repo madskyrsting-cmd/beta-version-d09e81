@@ -1,0 +1,37 @@
+{
+  "name": "Kragnæs Landsby",
+  "short_name": "Kragnæs",
+  "description": "Nyheder, arrangementer og fællesskab i Kragnæs på Ærø.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f7f2",
+  "theme_color": "#244c43",
+  "lang": "da",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nyheder",
+      "url": "./#nyheder"
+    },
+    {
+      "name": "Arrangementer",
+      "url": "./#arrangementer"
+    }
+  ]
+}
