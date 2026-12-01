@@ -220,7 +220,7 @@ if(signupForm){
    'Medlemskab: '+membership,'',
    'Jeg indbetaler kontingent til Rise Sparekasse, reg.nr. 0847, kontonr. 0000590606.','','Venlig hilsen',get('signup-name')
   ];
-  const url='mailto:madskyrsting@mac.com?subject='+encodeURIComponent('Indmeldelse – Kragnæs Havn Bådelaug – '+get('signup-name'))+'&body='+encodeURIComponent(lines.join('\\n'));
+  const url='mailto:madskyrsting@mac.com?subject='+encodeURIComponent('Indmeldelse – Kragnæs Havn Bådelaug – '+get('signup-name'))+'&body='+encodeURIComponent(lines.join('\n'));
   document.getElementById('signup-status').textContent='Din e-mail er klar. Send den fra dit mailprogram, og betal derefter kontingentet.';
   window.location.href=url;
  });
