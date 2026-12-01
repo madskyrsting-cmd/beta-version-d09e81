@@ -206,6 +206,19 @@ if ('serviceWorker' in navigator) {
 // Indmeldelse åbner en forudfyldt e-mail. Der gemmes ikke persondata på hjemmesiden.
 const signupForm=document.getElementById('signup-form');
 if(signupForm){
+ const selection=document.getElementById('signup-selection');
+ const refreshMembershipChoice=()=>{
+  const selected=signupForm.querySelector('input[name="membership"]:checked')?.value;
+  if(selection){
+   const label=selected==='baad'?'Medlemskab med båd · 300 kr. om året':'Almindeligt medlemskab · 100 kr. om året';
+   selection.replaceChildren(document.createTextNode('✓ Du har valgt: '));
+   const strong=document.createElement('strong');
+   strong.textContent=label;
+   selection.append(strong);
+  }
+ };
+ signupForm.querySelectorAll('input[name="membership"]').forEach(radio=>radio.addEventListener('change',refreshMembershipChoice));
+ refreshMembershipChoice();
  signupForm.addEventListener('submit',event=>{
   event.preventDefault();
   if(!signupForm.reportValidity())return;
