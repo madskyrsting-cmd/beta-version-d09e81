@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Kragnæs Landsby",
+    "slug": "kragnaes-landsby",
+    "scheme": "kragnaeslandsby",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dk.kragnaeslandsby.app"
+    },
+    "android": {
+      "package": "dk.kragnaeslandsby.app",
+      "edgeToEdgeEnabled": true
+    },
+    "extra": {
+      "website": "https://www.kragnaeslandsby.dk"
+    }
+  }
+}
